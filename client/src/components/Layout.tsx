@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { LayoutDashboard, BookOpen, BarChart2, CheckCircle2, Menu } from "lucide-react";
+import { LayoutDashboard, BookOpen, BarChart2, CheckCircle2, Menu, Github } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
@@ -53,7 +53,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         })}
       </nav>
       
-      <div className="mt-auto px-6 py-4">
+      <div className="mt-auto px-6 py-4 space-y-4">
         <div className="bg-sidebar-accent/50 rounded-xl p-4 border border-sidebar-border">
           <h4 className="text-sm font-semibold mb-1">Weekly Goal</h4>
           <div className="w-full bg-secondary h-2 rounded-full overflow-hidden mb-2">
@@ -61,6 +61,16 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
           <p className="text-xs text-muted-foreground">12/18 topics reviewed</p>
         </div>
+
+        <a 
+          href="https://github.com" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors px-1"
+        >
+          <Github className="w-4 h-4" />
+          <span>View on GitHub</span>
+        </a>
       </div>
     </div>
   );
